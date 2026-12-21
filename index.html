@@ -3,286 +3,185 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hunter Glass | Cybersecurity Analyst: GRC, IAM, Secure Software</title>
-  <meta name="description" content="Hunter Glass: cybersecurity analyst in Kansas City. Led 3 of 3 ISO 27001 implementations to certification, 18+ security audits, quarterly access reviews for about 700 users, and the identity layer of a live multi-tenant SaaS." />
-  <meta name="author" content="Hunter Glass" />
+  <title>Hunter Glass</title>
+  <meta name="description" content="Instrumentation and controls engineer at Kiewit with a background in security audits, ISO 27001 and software. Lenexa, Kansas." />
   <link rel="canonical" href="https://hglass.dev/" />
-
-  <!-- Open Graph -->
   <meta property="og:type" content="profile" />
-  <meta property="og:title" content="Hunter Glass | Cybersecurity Analyst: GRC, IAM, Secure Software" />
-  <meta property="og:description" content="Cybersecurity analyst in Kansas City: 3 of 3 ISO 27001 implementations certified, 18+ audits, access governance at Kiewit, and the security stack of a live SaaS." />
+  <meta property="og:title" content="Hunter Glass" />
+  <meta property="og:description" content="Instrumentation and controls engineer at Kiewit with a background in security audits, ISO 27001 and software. Lenexa, Kansas." />
   <meta property="og:url" content="https://hglass.dev/" />
   <meta name="twitter:card" content="summary" />
-
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b1c1e'/%3E%3Cpath d='M9 9v14M9 16h7M16 9v14' stroke='%23ededee' stroke-width='2.4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#1b1c1e" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="stylesheet" href="./styles/index.css" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2309090b'/%3E%3Cpath d='M9 9v14M9 16h7M16 9v14' stroke='%23c6fc4a' stroke-width='2.4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
-  <meta name="theme-color" content="#09090b" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400..700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #1b1c1e;
+      --line: #34363a;
+      --text: #ededee;
+      --body: #c3c5c9;
+      --dim: #979aa1;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--body); font: 400 16.5px/1.6 "Libre Franklin", Arial, sans-serif; }
+    h1, h2, h3, p, ul, dl, dd { margin: 0; }
+    a { color: var(--text); text-decoration: underline; text-decoration-color: #6a6d74; text-underline-offset: 3px; }
+    a:hover { text-decoration-color: currentColor; }
+    :focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Hunter Glass",
-    "url": "https://hglass.dev/",
-    "jobTitle": "Cybersecurity Analyst",
-    "address": { "@type": "PostalAddress", "addressLocality": "Lenexa", "addressRegion": "KS", "addressCountry": "US" },
-    "knowsAbout": ["Cybersecurity", "GRC", "ISO 27001", "SOC 2", "Identity and Access Management", "Access Reviews", "OAuth 2.0", "Application Security"],
-    "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Kansas" },
-    "sameAs": [
-      "https://www.linkedin.com/in/hunter-glass-734313195/",
-      "https://github.com/hunterg123"
-    ]
-  }
-  </script>
+    .page { max-width: 1080px; margin: 0 auto; padding: 72px 40px 80px; display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 80px; }
+
+    .side { position: sticky; top: 72px; align-self: start; }
+    .side h1 { color: var(--text); font-size: 24px; line-height: 1.25; font-weight: 700; letter-spacing: -.01em; }
+    .side p { margin-top: 4px; color: var(--dim); font-size: 15px; line-height: 1.5; }
+    .side ul { list-style: none; padding: 0; margin-top: 28px; font-size: 15.5px; line-height: 1.95; }
+
+    .intro { color: var(--text); font-size: 21px; line-height: 1.5; }
+    .intro + p { margin-top: 16px; }
+
+    section { margin-top: 60px; scroll-margin-top: 40px; }
+    h2 { color: var(--text); font-size: 21px; line-height: 1.3; font-weight: 700; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+
+    .job { margin-top: 28px; }
+    .job + .job { margin-top: 40px; }
+    .job header { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; }
+    h3 { color: var(--text); font-size: 17px; line-height: 1.4; font-weight: 600; }
+    .date { flex: none; color: var(--dim); font-size: 15px; }
+    .job > p { margin-top: 6px; }
+    .job ul { margin-top: 10px; padding-left: 20px; }
+    .job li { margin-top: 6px; }
+    .job li::marker { color: var(--dim); }
+
+    dl { margin-top: 20px; display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 12px 24px; }
+    dt { color: var(--text); font-weight: 600; }
+
+    #contact p { margin-top: 20px; }
+
+    @media (max-width: 820px) {
+      .page { display: block; padding: 36px 20px 56px; }
+      .side { position: static; }
+      .side ul { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 0 20px; line-height: 44px; }
+      .side .jump { display: none; }
+      main { margin-top: 28px; }
+      .intro { font-size: 19.5px; }
+      section { margin-top: 48px; }
+      .job header { display: block; }
+      dl { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+      dd + dt { margin-top: 12px; }
+    }
+  </style>
 </head>
 <body>
-  <div class="page-shell">
-    <header class="hero" id="top">
-      <div class="hero__label">Hunter Glass</div>
-      <div class="hero__layout">
-        <div class="hero__copy">
-          <p class="hero__eyebrow">Cybersecurity Analyst &middot; GRC &middot; Identity &amp; Access &middot; Kansas City</p>
-          <h1>GRC that passes audits. Identity security I build and run.</h1>
-          <p class="hero__summary">
-            Cybersecurity analyst who led 3 of 3 ISO 27001 implementations to certification, ran fieldwork on 18+
-            audits across ISO 27001, SOC 2 and TISAX, and owned 8 to 10 client engagements at once. At Kiewit I own a
-            quarterly user access review covering about 700 users, backed by a Power BI control that reconciles
-            authorization against Active Directory. I also co-founded PortalVision, a live multi-tenant SaaS for NCAA
-            athletics, where I own authentication, token validation, RBAC and the CI/CD pipeline.
-          </p>
-          <div class="hero__actions">
-            <a class="button button--primary" href="https://www.linkedin.com/in/hunter-glass-734313195/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a class="button button--secondary" href="mailto:hunterglass25@gmail.com">Email</a>
-            <a class="button button--secondary" href="https://github.com/hunterg123" target="_blank" rel="noopener noreferrer">GitHub</a>
-          </div>
-        </div>
+  <div class="page">
+    <div class="side">
+      <h1>Hunter Glass</h1>
+      <p>Cybersecurity and controls engineering<br />Lenexa, Kansas</p>
+      <ul>
+        <li><a href="mailto:hunterglass25@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/hunter-glass-734313195/">LinkedIn</a></li>
+        <li><a href="https://github.com/hunterg123">GitHub</a></li>
+      </ul>
+      <ul class="jump">
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+      </ul>
+    </div>
 
-        <aside class="hero__panel" aria-label="At a glance">
-          <p class="hero__panel-label">At a glance</p>
-          <ul class="hero__facts">
-            <li><span class="fact__n">3/3</span><span>ISO 27001 implementations certified</span></li>
-            <li><span class="fact__n">18+</span><span>audits across ISO 27001, SOC 2 and TISAX</span></li>
-            <li><span class="fact__n">~700</span><span>users covered by quarterly access reviews</span></li>
-            <li><span class="fact__n">40+</span><span>security policies and procedures written</span></li>
+    <main>
+      <p class="intro">I'm an instrumentation and controls engineer at Kiewit. I design DCS networks for power plants, and I handle some of the cybersecurity work too. Before that I spent two years at CBIZ Technology running audits and ISO 27001 implementations.</p>
+      <p>I also built <a href="https://portalvision.io">PortalVision</a>, a web app for NCAA athletics. I write all of the code. I have two computer science degrees from the University of Kansas and have been writing software since 2020.</p>
+
+      <section id="experience">
+        <h2>Experience</h2>
+
+        <article class="job">
+          <header><h3>Instrumentation and Controls Engineer, Kiewit</h3><span class="date">Jul 2026 to now</span></header>
+          <ul>
+            <li>Design distributed control system (DCS) networks for power plants.</li>
+            <li>Do the instrumentation estimating for power plant projects.</li>
+            <li>Review the cybersecurity clauses in client contracts and send back redlines. I've done 5 so far.</li>
+            <li>Maintain the 12 NERC CIP documents.</li>
+            <li>Built a dashboard that shows who needs to be removed from a restricted project drive, and wrote the SOP for escalations and removals.</li>
+            <li>Drafted redlines for an industry working group's response to a DOE grid cybersecurity policy. They went into the group's final draft.</li>
           </ul>
-        </aside>
-      </div>
-    </header>
+        </article>
 
-    <main class="page-content">
-      <nav class="toc" aria-label="Jump to sections">
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#certificates">Certifications</a>
-        <a href="#skills">Technical Skills</a>
-      </nav>
+        <article class="job">
+          <header><h3>Co-founder, <a href="https://portalvision.io">PortalVision</a></h3><span class="date">Apr 2025 to now</span></header>
+          <p>A web app for NCAA athletics, live with its first program. It runs on Java and Spring Boot, React, PostgreSQL and Auth0, in Docker on Render.</p>
+          <ul>
+            <li>Wrote the login and access code: token validation on Auth0 and three user roles stored in the database.</li>
+            <li>Built a chat assistant on the Gemini API that answers questions about a school's data. It can only call tools I wrote, and it never writes its own SQL.</li>
+            <li>Kept each school's data separate. For the assistant, that check is in the tool code, so a prompt can't get around it.</li>
+            <li>Set up GitHub CI to run the unit and integration tests, with Dependabot watching for vulnerable packages.</li>
+          </ul>
+        </article>
 
-      <section class="section" id="experience">
-        <div class="section__intro">
-          <h2>Experience</h2>
-        </div>
+        <article class="job">
+          <header><h3>Associate Consultant, CBIZ Technology</h3><span class="date">Jul 2024 to Jun 2026</span></header>
+          <p>I ran 8 to 10 client engagements at a time for SaaS, automotive and financial companies. The biggest had more than 5,000 employees.</p>
+          <ul>
+            <li>Led 3 ISO 27001 implementations from the first policies through the Stage 2 audit. All 3 clients certified, and one also certified to ISO 27701.</li>
+            <li>Did the fieldwork and control testing on 18+ audits: ISO 27001, 27017, 27018, 27701, SOC 2 and TISAX.</li>
+            <li>Ran 5 of those as TISAX AL3 readiness audits, and led 1 TISAX implementation.</li>
+            <li>Built client risk registers and tracked the fixes, including pentest findings against each client's patch deadlines.</li>
+            <li>Reviewed vendors: SOC 2 reports, questionnaires, risk scores and contract security clauses.</li>
+            <li>Wrote 40+ security policies and procedures. One was a backup procedure a client was missing going into Stage 2. They passed the restore test and certified.</li>
+          </ul>
+        </article>
 
-        <div class="timeline">
-          <article class="role">
-            <div class="role__header">
-              <div>
-                <p class="role__org">Kiewit</p>
-                <h3>Instrumentation &amp; Controls Engineer, Cybersecurity SME</h3>
-              </div>
-              <p class="role__duration">Jul 2026 to Present</p>
-            </div>
-            <ul class="detail-list">
-              <li>Own the quarterly user access review for a restricted project drive: wrote the SOP, set the review cadence and make the keep or remove call on each account (2 reviews, about 700 users audited).</li>
-              <li>Built a Power BI control that joins the authorized roster to Active Directory group membership, flags users who lack required authorization or background checks and routes each removal to the manager or a ticket.</li>
-              <li>Cybersecurity SME on client contracts: reviewed security clauses on 5 contracts and delivered redlines and feedback; maintain a set of 12 controlled compliance documents.</li>
-              <li>Drafted redlines to an industry supply chain working group's response to DOE grid cybersecurity policy; the redlines were incorporated into the group's final draft sent to the drafter.</li>
-            </ul>
-          </article>
+        <article class="job">
+          <header><h3>IT / Internal Audit Intern, CBIZ</h3><span class="date">Jan to Jul 2024</span></header>
+          <ul>
+            <li>Tested cybersecurity and IT general controls against FDICIA and SOX, and wrote up the high-risk findings.</li>
+          </ul>
+        </article>
 
-          <article class="role">
-            <div class="role__header">
-              <div>
-                <p class="role__org">CBIZ Technology</p>
-                <h3>Associate Consultant</h3>
-              </div>
-              <p class="role__duration">Jul 2024 to Jun 2026</p>
-            </div>
-            <ul class="detail-list">
-              <li>Owned 8 to 10 concurrent client engagements across SaaS, defense, automotive and financial services clients of up to 5,000+ employees.</li>
-              <li>Led 3 ISO 27001 implementations end to end, from policy set and risk assessment through Stage 1 and Stage 2; all 3 certified, and one also certified to ISO 27701 as a processor (DPA, ROPA, PII inventory).</li>
-              <li>Ran fieldwork and control testing on 18+ audits across ISO 27001, 27017, 27018, 27701, SOC 2 (Security, Availability) and TISAX, including 5 TISAX AL3 readiness audits.</li>
-              <li>Built and maintained client risk registers from an SCF-based gap assessment, pentest findings and internal risks; tracked pentest findings against each client's vulnerability SLA by CVSS score.</li>
-              <li>Assessed third-party risk: reviewed vendor SOC 2 reports and questionnaires, tiered vendors, scored inherent and residual risk and reviewed contract security clauses.</li>
-              <li>Wrote 40+ security policies and procedures (access management, change management, incident response, SDLC) with named control owners; mapped controls and evidence in Drata and Vanta.</li>
-            </ul>
-          </article>
-
-          <article class="role">
-            <div class="role__header">
-              <div>
-                <p class="role__org">CBIZ</p>
-                <h3>Intern, IT / Internal Audit</h3>
-              </div>
-              <p class="role__duration">Jan 2024 to Jul 2024</p>
-            </div>
-            <ul class="detail-list">
-              <li>Evaluated cybersecurity controls and IT general controls against FDICIA and SOX requirements.</li>
-              <li>Documented audit findings in priority order, highest-risk control weaknesses first.</li>
-            </ul>
-          </article>
-        </div>
+        <article class="job">
+          <header><h3>Information Security and Software Engineering Intern, Satcom Direct</h3><span class="date">Summers 2020 and 2021</span></header>
+          <ul>
+            <li>Worked on the frontend and backend of a flight-planning app in Angular, C# and SQL.</li>
+            <li>Prototyped OWASP Dependency-Track in the build pipeline to catch vulnerable third-party components.</li>
+          </ul>
+        </article>
       </section>
 
-      <section class="section" id="projects">
-        <div class="section__intro">
-          <h2>Projects &amp; early experience</h2>
-        </div>
-
-        <div class="timeline">
-          <article class="role">
-            <div class="role__header">
-              <div>
-                <p class="role__org">PortalVision</p>
-                <h3>Co-Founder</h3>
-              </div>
-              <p class="role__duration">Apr 2025 to Present</p>
-            </div>
-            <p class="role__note"><a href="https://portalvision.io" target="_blank" rel="noopener noreferrer">portalvision.io</a></p>
-            <ul class="detail-list">
-              <li>Run a production multi-tenant SaaS for NCAA athletics, live with 1 NCAA program (React, Spring Boot, PostgreSQL, Auth0, Docker on Render); own the full security and software stack.</li>
-              <li>Built JWT and refresh token validation (audience, issuer, user still active) and three-tier RBAC (site admin, org admin, user) enforced in the application database, with tenant isolation across the data model.</li>
-              <li>Shipped the privileged admin console for user and organization lifecycle management, isolating administrative actions behind elevated role checks via the Auth0 Management API.</li>
-              <li>Run a CI/CD pipeline with Dependabot dependency vulnerability scanning and build checks; secure APIs with CORS policy and bearer token enforcement.</li>
-            </ul>
-          </article>
-
-          <article class="role">
-            <div class="role__header">
-              <div>
-                <p class="role__org">University of Kansas</p>
-                <h3>MeshMapper, Master's Research Project</h3>
-              </div>
-              <p class="role__duration">May to Dec 2023</p>
-            </div>
-            <ul class="detail-list">
-              <li>Built the device-mapping platform for KU research on secure Bluetooth mesh and BLE networks, which rotated encryption keys through ESP32 firmware updates.</li>
-              <li>Mapped mesh devices across a user-defined region to verify reliability and connectivity (JavaScript, HTML, Google Cloud, Google Maps API).</li>
-            </ul>
-          </article>
-
-          <article class="role">
-            <div class="role__header">
-              <div>
-                <p class="role__org">Satcom Direct</p>
-                <h3>Information Security / Software Engineering Intern</h3>
-              </div>
-              <p class="role__duration">Summers 2020 and 2021</p>
-            </div>
-            <ul class="detail-list">
-              <li>Prototyped an OWASP Dependency-Track integration for the CI/CD pipeline to surface vulnerable third-party components in the software supply chain.</li>
-              <li>Built backend and frontend features (Angular, C#, SQL) for a SaaS flight-planning platform used by corporate and private aviation customers.</li>
-            </ul>
-          </article>
-        </div>
+      <section id="skills">
+        <h2>Skills</h2>
+        <dl>
+          <dt>Frameworks</dt><dd>ISO 27001, 27701, 27017 and 27018, SOC 2, TISAX, SCF, NIST CSF, NERC CIP, SOX and FDICIA</dd>
+          <dt>Audit and risk</dt><dd>Control testing, risk registers, vendor reviews, access reviews, policy writing, contract review, Drata, Vanta</dd>
+          <dt>Identity</dt><dd>Auth0, OAuth 2.0, OIDC, JWT, role-based access</dd>
+          <dt>Software</dt><dd>Java, Spring Boot, Python, JavaScript, TypeScript, React, SQL, C#, C, C++, Docker, Git, Linux</dd>
+          <dt>Controls</dt><dd>DCS network design, instrumentation estimating</dd>
+        </dl>
       </section>
 
-      <section class="section section--grid">
-        <div class="info-card" id="education">
-          <h2>Education</h2>
-          <ul class="detail-list">
-            <li>M.S., Computer Science (cybersecurity and secure systems emphasis), University of Kansas, Dec 2023</li>
-            <li>B.S., Computer Science, Cybersecurity certificate, University of Kansas, May 2022</li>
-          </ul>
-        </div>
-
-        <div class="info-card" id="certificates">
-          <h2>Certifications</h2>
-          <ul class="detail-list">
-            <li>CompTIA Security+, Oct 2025</li>
-            <li>ISO/IEC 27001 Implementer, Jan 2025</li>
-            <li>ISACA member</li>
-          </ul>
-        </div>
+      <section id="education">
+        <h2>Education and certifications</h2>
+        <article class="job">
+          <header><h3>M.S. Computer Science, University of Kansas</h3><span class="date">Dec 2023</span></header>
+          <p>Focused on security. The labs covered reverse engineering and writing buffer overflow exploits, using Ghidra, GDB, Metasploit, Wireshark, nmap and Burp Suite.</p>
+        </article>
+        <article class="job" style="margin-top:24px">
+          <header><h3>B.S. Computer Science, University of Kansas</h3><span class="date">May 2022</span></header>
+          <p>With a cybersecurity certificate.</p>
+        </article>
+        <article class="job" style="margin-top:24px">
+          <header><h3>CompTIA Security+</h3><span class="date">Oct 2025</span></header>
+          <header style="margin-top:6px"><h3>ISO/IEC 27001 Implementer</h3><span class="date">Jan 2025</span></header>
+        </article>
       </section>
 
-      <section class="section" id="skills">
-        <div class="section__intro">
-          <h2>Technical skills</h2>
-        </div>
-
-        <div class="skill-grid">
-          <article class="skill-card">
-            <h3>Security Domains</h3>
-            <p>GRC, Identity &amp; Access Management, Application Security, Third-Party Risk, Vulnerability Management.</p>
-          </article>
-
-          <article class="skill-card">
-            <h3>Control Frameworks</h3>
-            <p>ISO 27001, ISO 27701, ISO 27017, ISO 27018, SOC 2 (Security, Availability), TISAX AL3 / VDA ISA, NIST CSF, SCF, SOX, FDICIA.</p>
-          </article>
-
-          <article class="skill-card">
-            <h3>GRC</h3>
-            <p>Risk assessment, risk registers, internal audit, control testing, vendor tiering, policy writing, control and evidence mapping (Drata, Vanta).</p>
-          </article>
-
-          <article class="skill-card">
-            <h3>Identity &amp; Access</h3>
-            <p>User access reviews, Active Directory group governance, deprovisioning, OAuth 2.0 / OIDC, JWT and refresh tokens, Auth0, Spring Security, RBAC, tenant isolation.</p>
-          </article>
-
-          <article class="skill-card">
-            <h3>Tools &amp; Platforms</h3>
-            <p>Docker, Linux, Git, CI/CD with Dependabot, PostgreSQL, Render, Google Cloud Platform, Power BI.</p>
-          </article>
-
-          <article class="skill-card">
-            <h3>Programming</h3>
-            <p>Java (Spring Boot), Python, SQL, JavaScript / React, C#, Bash, C, C++.</p>
-          </article>
-
-          <article class="skill-card skill-card--accent">
-            <h3>Profiles</h3>
-            <div class="profile-links">
-              <a href="https://github.com/hunterg123" target="_blank" rel="noopener noreferrer">GitHub</a>
-              <a href="https://www.linkedin.com/in/hunter-glass-734313195/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-              <a href="https://portalvision.io" target="_blank" rel="noopener noreferrer">PortalVision</a>
-            </div>
-          </article>
-        </div>
+      <section id="contact">
+        <h2>Contact</h2>
+        <p><a href="mailto:hunterglass25@gmail.com">hunterglass25@gmail.com</a></p>
       </section>
     </main>
-
-    <footer class="site-footer">
-      <p>&copy; 2026 Hunter Glass</p>
-      <a href="#top">Back to top &uarr;</a>
-    </footer>
   </div>
-
-  <script>
-    // Progressive enhancement: highlight the current section in the nav.
-    (function () {
-      var links = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
-      if (!('IntersectionObserver' in window) || !links.length) return;
-      var map = {};
-      links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
-      var observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          var link = map[entry.target.id];
-          if (link && entry.isIntersecting) {
-            links.forEach(function (l) { l.classList.remove('is-active'); });
-            link.classList.add('is-active');
-          }
-        });
-      }, { rootMargin: '-45% 0px -50% 0px' });
-      ['experience', 'projects', 'education', 'skills'].forEach(function (id) {
-        var el = document.getElementById(id);
-        if (el) observer.observe(el);
-      });
-    })();
-  </script>
 </body>
 </html>
